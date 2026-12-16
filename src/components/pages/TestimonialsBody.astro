@@ -1,0 +1,317 @@
+---
+import { tinaField } from '@tinacms/astro';
+interface Props { data: any }
+const d = Astro.props.data;
+const tf = (p: string) => tinaField(d, p);
+---
+
+<!-- ACT 1 - HERO - device family: REVEAL -->
+<section aria-labelledby="hero-title" class="hero" data-sc-act="flow">
+<div class="hero__inner wrap">
+<div class="hero__copy" data-sc-in="" data-sc-stagger="90">
+<p class="eyebrow" data-tina-field={tf('s1.p_1')}>{d.s1.p_1}</p>
+<h1 class="hero__title" id="hero-title">{d.s1.h1_2} <em data-tina-field={tf('s1.em_3')}>{d.s1.em_3}</em></h1>
+<p class="hero__sub" data-tina-field={tf('s1.p_4')}>{d.s1.p_4}</p>
+<div class="hero__actions">
+<a class="btn btn--primary btn--lg" href="contact.html">{d.s1.a_5} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a>
+<a class="btn btn--ghost-light btn--lg" data-tina-field={tf('s1.a_6')} href="#the-wall">{d.s1.a_6}</a>
+</div>
+<ul class="hero__facts">
+<li data-tina-field={tf('s1.li_7')}>{d.s1.li_7}</li>
+<li data-tina-field={tf('s1.li_8')}>{d.s1.li_8}</li>
+<li data-tina-field={tf('s1.li_9')}>{d.s1.li_9}</li>
+</ul>
+</div>
+<div class="hero__stage" data-sc-in="">
+<div class="media-frame media-frame--wide">
+<img alt="Johnny Bravo hosting the GHBA Prism Awards show" data-sc-parallax="-0.08" data-tina-field={tf('s1.img_1')} height="720" src={d.s1.img_1} width="1280"/>
+</div>
+<p class="hero__caption" data-tina-field={tf('s1.p_10')}>{d.s1.p_10}</p>
+</div>
+</div>
+</section>
+<!-- ACT 2 - THE NUMBERS IN THE REFERENCES - device family: COUNTER
+       Libraries.dev effect 1 of 2: the BorderBeam host below -->
+<section aria-labelledby="numbers-title" class="section section--soft" data-sc-act="flow">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s2.p_1')}>{d.s2.p_1}</p>
+<h2 data-tina-field={tf('s2.h2_2')} id="numbers-title">{d.s2.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s2.p_3')}>{d.s2.p_3}</p>
+</div>
+<div class="card fx-beam-host" data-beam="">
+<ul class="stat-row">
+<li>
+<span class="stat">
+<span class="stat__num"><span data-sc-count="0 8" data-sc-count-at="0.08 0.5">8</span></span>
+<span class="stat__label">Straight years hosting the Travis Elementary live auction</span>
+</span>
+</li>
+<li>
+<span class="stat">
+<span class="stat__num"><span data-sc-count="0 4" data-sc-count-at="0.16 0.58">4</span></span>
+<span class="stat__label">Straight years hired for every Katy High School event</span>
+</span>
+</li>
+<li>
+<span class="stat">
+<span class="stat__num"><span data-sc-count="0 70,000" data-sc-count-at="0.24 0.66">70,000</span></span>
+<span class="stat__label">People in the crowd he hosted for a stadium halftime show</span>
+</span>
+</li>
+<li>
+<span class="stat">
+<span class="stat__num">$<span data-sc-count="500,000 600,000" data-sc-count-at="0.32 0.74">600,000</span></span>
+<span class="stat__label">Raised at a gala that set a $500,000 goal</span>
+</span>
+</li>
+</ul>
+<p class="note mt-6" data-tina-field={tf('s2.p_4')}>{d.s2.p_4}</p>
+</div>
+</div>
+</section>
+<!-- ACT 3 - FEATURED REFERENCE - device family: KINETIC TYPE -->
+<section aria-labelledby="featured-title" class="section section--dark" data-sc-act="flow">
+<div class="wrap wrap--narrow">
+<div class="section__head section__head--center" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s3.p_1')}>{d.s3.p_1}</p>
+<h2 data-sc-cue="0.02 1 0.12" data-sc-kinetic="words" data-tina-field={tf('s3.h2_2')} id="featured-title">{d.s3.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s3.p_3')}>{d.s3.p_3}</p>
+</div>
+<figure class="card card--quote quote quote--feature" data-sc-in="">
+<img alt="Presbyterian School" class="quote__mark" data-tina-field={tf('s3.img_1')} height="88" loading="lazy" src={d.s3.img_1} width="88"/>
+<blockquote class="quote__text" data-tina-field={tf('s3.blockquote_4')}>{d.s3.blockquote_4}</blockquote>
+<figcaption class="quote__who">{d.s3.figcaption_5}<span class="quote__org" data-tina-field={tf('s3.span_6')}>{d.s3.span_6}</span></figcaption>
+</figure>
+</div>
+</section>
+<!-- ACT 4 - THE WALL OF REFERENCES - device family: REVEAL -->
+<section aria-labelledby="wall-title" class="section" data-sc-act="flow" id="the-wall">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s4.p_1')}>{d.s4.p_1}</p>
+<h2 data-tina-field={tf('s4.h2_2')} id="wall-title">{d.s4.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s4.p_3')}>{d.s4.p_3}</p>
+</div>
+<div class="quote-wall" data-sc-in="" data-sc-stagger="45">
+<figure class="card card--quote quote">
+<img alt="Catholic Charities" class="quote__mark" data-tina-field={tf('s4.img_1')} height="64" loading="lazy" src={d.s4.img_1} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_4')}>{d.s4.blockquote_4}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_5}<span class="quote__org" data-tina-field={tf('s4.span_6')}>{d.s4.span_6}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Incarnate Word Academy" class="quote__mark" data-tina-field={tf('s4.img_2')} height="64" loading="lazy" src={d.s4.img_2} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_7')}>{d.s4.blockquote_7}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_8}<span class="quote__org" data-tina-field={tf('s4.span_9')}>{d.s4.span_9}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Children&rsquo;s Safe Harbor" class="quote__mark" data-tina-field={tf('s4.img_3')} height="64" loading="lazy" src={d.s4.img_3} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_10')}>{d.s4.blockquote_10}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_11}<span class="quote__org" data-tina-field={tf('s4.span_12')}>{d.s4.span_12}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="The Leukemia &amp; Lymphoma Society" class="quote__mark" data-tina-field={tf('s4.img_4')} height="64" loading="lazy" src={d.s4.img_4} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_13')}>{d.s4.blockquote_13}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_14}<span class="quote__org" data-tina-field={tf('s4.span_15')}>{d.s4.span_15}</span></figcaption>
+</figure>
+<figure class="card card--quote quote quote--wide">
+<img alt="Lillian Farms Washington Texas" class="quote__mark" data-tina-field={tf('s4.img_5')} height="64" loading="lazy" src={d.s4.img_5} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_16')}>{d.s4.blockquote_16}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_17}<span class="quote__org" data-tina-field={tf('s4.span_18')}>{d.s4.span_18}</span></figcaption>
+</figure>
+<figure class="card card--quote quote quote--wide">
+<img alt="Katy High School" class="quote__mark" data-tina-field={tf('s4.img_6')} height="64" loading="lazy" src={d.s4.img_6} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_19')}>{d.s4.blockquote_19}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_20}<span class="quote__org" data-tina-field={tf('s4.span_21')}>{d.s4.span_21}</span></figcaption>
+</figure>
+<figure class="card card--quote quote quote--wide">
+<img alt="Owner, Cyclone Anaya&rsquo;s Restaurant" class="quote__mark" data-tina-field={tf('s4.img_7')} height="64" loading="lazy" src={d.s4.img_7} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_22')}>{d.s4.blockquote_22}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_23}<span class="quote__org" data-tina-field={tf('s4.span_24')}>{d.s4.span_24}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Memorial Parkway Junior High" class="quote__mark" data-tina-field={tf('s4.img_8')} height="64" loading="lazy" src={d.s4.img_8} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_25')}>{d.s4.blockquote_25}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_26}<span class="quote__org" data-tina-field={tf('s4.span_27')}>{d.s4.span_27}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Executive Director, Meineke Car Care Bowl of Texas (formerly the Texas Bowl)" class="quote__mark" data-tina-field={tf('s4.img_9')} height="64" loading="lazy" src={d.s4.img_9} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_28')}>{d.s4.blockquote_28}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_29}<span class="quote__org" data-tina-field={tf('s4.span_30')}>{d.s4.span_30}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Ruthie Courville" class="quote__mark" data-tina-field={tf('s4.img_10')} height="64" loading="lazy" src={d.s4.img_10} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_31')}>{d.s4.blockquote_31}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_32}<span class="quote__org" data-tina-field={tf('s4.span_33')}>{d.s4.span_33}</span></figcaption>
+</figure>
+<figure class="card card--quote quote quote--wide">
+<img alt="Co-Chair, Mayde Creek High School" class="quote__mark" data-tina-field={tf('s4.img_11')} height="64" loading="lazy" src={d.s4.img_11} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_34')}>{d.s4.blockquote_34}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_35}<span class="quote__org" data-tina-field={tf('s4.span_36')}>{d.s4.span_36}</span></figcaption>
+</figure>
+<figure class="card card--quote quote quote--wide">
+<img alt="" class="quote__mark" data-tina-field={tf('s4.img_12')} height="64" loading="lazy" src={d.s4.img_12} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_37')}>{d.s4.blockquote_37}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_38}<span class="quote__org" data-tina-field={tf('s4.span_39')}>{d.s4.span_39}</span></figcaption>
+</figure>
+<figure class="card card--quote quote quote--wide">
+<img alt="Wedding at The Alden in Downtown Houston" class="quote__mark" data-tina-field={tf('s4.img_13')} height="64" loading="lazy" src={d.s4.img_13} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_40')}>{d.s4.blockquote_40}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_41}<span class="quote__org" data-tina-field={tf('s4.span_42')}>{d.s4.span_42}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Cy Lakes High School Prom Coordinator at the Berry Center" class="quote__mark" data-tina-field={tf('s4.img_14')} height="64" loading="lazy" src={d.s4.img_14} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_43')}>{d.s4.blockquote_43}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_44}<span class="quote__org" data-tina-field={tf('s4.span_45')}>{d.s4.span_45}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Seven Lakes High School Prom Coordinator at the Hilton Post Oak" class="quote__mark" data-tina-field={tf('s4.img_15')} height="64" loading="lazy" src={d.s4.img_15} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_46')}>{d.s4.blockquote_46}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_47}<span class="quote__org" data-tina-field={tf('s4.span_48')}>{d.s4.span_48}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Erika&rsquo;s sweet 16 Birthday" class="quote__mark" data-tina-field={tf('s4.img_16')} height="64" loading="lazy" src={d.s4.img_16} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_49')}>{d.s4.blockquote_49}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_50}<span class="quote__org" data-tina-field={tf('s4.span_51')}>{d.s4.span_51}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Wedding at the La Colombe Dor" class="quote__mark" data-tina-field={tf('s4.img_17')} height="64" loading="lazy" src={d.s4.img_17} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_52')}>{d.s4.blockquote_52}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_53}<span class="quote__org" data-tina-field={tf('s4.span_54')}>{d.s4.span_54}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="" class="quote__mark" data-tina-field={tf('s4.img_18')} height="64" loading="lazy" src={d.s4.img_18} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_55')}>{d.s4.blockquote_55}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_56}<span class="quote__org" data-tina-field={tf('s4.span_57')}>{d.s4.span_57}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Travis Elementary Auction Chair" class="quote__mark" data-tina-field={tf('s4.img_19')} height="64" loading="lazy" src={d.s4.img_19} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_58')}>{d.s4.blockquote_58}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_59}<span class="quote__org" data-tina-field={tf('s4.span_60')}>{d.s4.span_60}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Travis Elementary Auction Chair" class="quote__mark" data-tina-field={tf('s4.img_20')} height="64" loading="lazy" src={d.s4.img_20} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_61')}>{d.s4.blockquote_61}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_62}<span class="quote__org" data-tina-field={tf('s4.span_63')}>{d.s4.span_63}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Founder, BONA Foundation and BONA Fitness" class="quote__mark" data-tina-field={tf('s4.img_21')} height="64" loading="lazy" src={d.s4.img_21} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_64')}>{d.s4.blockquote_64}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_65}<span class="quote__org" data-tina-field={tf('s4.span_66')}>{d.s4.span_66}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Wedding at the Crystal Ballroom" class="quote__mark" data-tina-field={tf('s4.img_22')} height="64" loading="lazy" src={d.s4.img_22} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_67')}>{d.s4.blockquote_67}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_68}<span class="quote__org" data-tina-field={tf('s4.span_69')}>{d.s4.span_69}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<img alt="Nehemiah Center" class="quote__mark" data-tina-field={tf('s4.img_23')} height="64" loading="lazy" src={d.s4.img_23} width="64"/>
+<blockquote class="quote__text" data-tina-field={tf('s4.blockquote_70')}>{d.s4.blockquote_70}</blockquote>
+<figcaption class="quote__who">{d.s4.figcaption_71}<span class="quote__org" data-tina-field={tf('s4.span_72')}>{d.s4.span_72}</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- ACT 5 - PARTNER RAIL - device family: PAN RAIL (pinned device 1 of 3) -->
+<section aria-labelledby="rail-title" class="section section--flush logo-rail" data-sc-act="pan" data-sc-span="1.6">
+<div class="sc-stage logo-rail__stage" data-sc-stage="">
+<div class="wrap">
+<p class="eyebrow" data-tina-field={tf('s5.p_1')} id="rail-title">{d.s5.p_1}</p>
+</div>
+<ul class="logo-rail" data-sc-pan="0.6">
+<li><img alt="Catholic Charities" data-tina-field={tf('s5.img_1')} height="112" loading="lazy" src={d.s5.img_1} width="200"/></li>
+<li><img alt="Incarnate Word Academy" data-tina-field={tf('s5.img_2')} height="112" loading="lazy" src={d.s5.img_2} width="200"/></li>
+<li><img alt="Presbyterian School" data-tina-field={tf('s5.img_3')} height="112" loading="lazy" src={d.s5.img_3} width="200"/></li>
+<li><img alt="Leukemia &amp; Lymphoma Society" data-tina-field={tf('s5.img_4')} height="112" loading="lazy" src={d.s5.img_4} width="200"/></li>
+<li><img alt="Nehemiah Center" data-tina-field={tf('s5.img_5')} height="112" loading="lazy" src={d.s5.img_5} width="200"/></li>
+<li><img alt="Travis Elementary" data-tina-field={tf('s5.img_6')} height="112" loading="lazy" src={d.s5.img_6} width="200"/></li>
+<li><img alt="Katy High School" data-tina-field={tf('s5.img_7')} height="112" loading="lazy" src={d.s5.img_7} width="200"/></li>
+<li><img alt="Seven Lakes High School" data-tina-field={tf('s5.img_8')} height="112" loading="lazy" src={d.s5.img_8} width="200"/></li>
+<li><img alt="Houston Astros" data-tina-field={tf('s5.img_9')} height="112" loading="lazy" src={d.s5.img_9} width="200"/></li>
+<li><img alt="H-E-B" data-tina-field={tf('s5.img_10')} height="112" loading="lazy" src={d.s5.img_10} width="200"/></li>
+<li><img alt="Houston Texans Foundation" data-tina-field={tf('s5.img_11')} height="112" loading="lazy" src={d.s5.img_11} width="200"/></li>
+<li><img alt="Houston Livestock Show and Rodeo" data-tina-field={tf('s5.img_12')} height="112" loading="lazy" src={d.s5.img_12} width="200"/></li>
+<li><img alt="89.3 KSBJ" data-tina-field={tf('s5.img_13')} height="112" loading="lazy" src={d.s5.img_13} width="200"/></li>
+<li><img alt="American Cancer Society" data-tina-field={tf('s5.img_14')} height="112" loading="lazy" src={d.s5.img_14} width="200"/></li>
+<li><img alt="City of Houston" data-tina-field={tf('s5.img_15')} height="112" loading="lazy" src={d.s5.img_15} width="200"/></li>
+<li><img alt="Junior League Houston" data-tina-field={tf('s5.img_16')} height="112" loading="lazy" src={d.s5.img_16} width="200"/></li>
+<li><img alt="Ronald McDonald House Houston" data-tina-field={tf('s5.img_17')} height="112" loading="lazy" src={d.s5.img_17} width="200"/></li>
+<li><img alt="Houston Symphony" data-tina-field={tf('s5.img_18')} height="112" loading="lazy" src={d.s5.img_18} width="200"/></li>
+<li><img alt="St. Agnes Academy" data-tina-field={tf('s5.img_19')} height="112" loading="lazy" src={d.s5.img_19} width="200"/></li>
+<li><img alt="Crohn's &amp; Colitis Foundation" data-tina-field={tf('s5.img_20')} height="112" loading="lazy" src={d.s5.img_20} width="200"/></li>
+</ul>
+</div>
+</section>
+<!-- ACT 6 - ORGANISATION WALL - device family: REVEAL -->
+<section aria-labelledby="orgs-title" class="section section--soft" data-sc-act="flow">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s6.p_1')}>{d.s6.p_1}</p>
+<h2 data-tina-field={tf('s6.h2_2')} id="orgs-title">{d.s6.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s6.p_3')}>{d.s6.p_3}</p>
+</div>
+<ul class="logo-wall" data-sc-in="">
+<li><img alt="Attack Poverty" data-tina-field={tf('s6.img_1')} height="112" loading="lazy" src={d.s6.img_1} width="200"/></li>
+<li><img alt="Boots for Troops" data-tina-field={tf('s6.img_2')} height="112" loading="lazy" src={d.s6.img_2} width="200"/></li>
+<li><img alt="Briarwood School" data-tina-field={tf('s6.img_3')} height="112" loading="lazy" src={d.s6.img_3} width="200"/></li>
+<li><img alt="Casa de Esperanza" data-tina-field={tf('s6.img_4')} height="112" loading="lazy" src={d.s6.img_4} width="200"/></li>
+<li><img alt="Children's Assessment Center" data-tina-field={tf('s6.img_5')} height="112" loading="lazy" src={d.s6.img_5} width="200"/></li>
+<li><img alt="Children's Museum Houston" data-tina-field={tf('s6.img_6')} height="112" loading="lazy" src={d.s6.img_6} width="200"/></li>
+<li><img alt="Covenant House" data-tina-field={tf('s6.img_7')} height="112" loading="lazy" src={d.s6.img_7} width="200"/></li>
+<li><img alt="Duchesne Academy" data-tina-field={tf('s6.img_8')} height="112" loading="lazy" src={d.s6.img_8} width="200"/></li>
+<li><img alt="Episcopal High School" data-tina-field={tf('s6.img_9')} height="112" loading="lazy" src={d.s6.img_9} width="200"/></li>
+<li><img alt="First Baptist Academy" data-tina-field={tf('s6.img_10')} height="112" loading="lazy" src={d.s6.img_10} width="200"/></li>
+<li><img alt="Frostwood Elementary" data-tina-field={tf('s6.img_11')} height="112" loading="lazy" src={d.s6.img_11} width="200"/></li>
+<li><img alt="Greater Houston Builders Association" data-tina-field={tf('s6.img_12')} height="112" loading="lazy" src={d.s6.img_12} width="200"/></li>
+<li><img alt="Harris County Sheriff's Office" data-tina-field={tf('s6.img_13')} height="112" loading="lazy" src={d.s6.img_13} width="200"/></li>
+<li><img alt="Help Cure HD" data-tina-field={tf('s6.img_14')} height="112" loading="lazy" src={d.s6.img_14} width="200"/></li>
+<li><img alt="Holy Spirit Episcopal" data-tina-field={tf('s6.img_15')} height="112" loading="lazy" src={d.s6.img_15} width="200"/></li>
+<li><img alt="Homemade Hope" data-tina-field={tf('s6.img_16')} height="112" loading="lazy" src={d.s6.img_16} width="200"/></li>
+<li><img alt="Houston Children's Charities" data-tina-field={tf('s6.img_17')} height="112" loading="lazy" src={d.s6.img_17} width="200"/></li>
+<li><img alt="Houston Police Foundation" data-tina-field={tf('s6.img_18')} height="112" loading="lazy" src={d.s6.img_18} width="200"/></li>
+<li><img alt="Jewish Family Services" data-tina-field={tf('s6.img_19')} height="112" loading="lazy" src={d.s6.img_19} width="200"/></li>
+<li><img alt="John Cooper School" data-tina-field={tf('s6.img_20')} height="112" loading="lazy" src={d.s6.img_20} width="200"/></li>
+<li><img alt="Junior Achievement" data-tina-field={tf('s6.img_21')} height="112" loading="lazy" src={d.s6.img_21} width="200"/></li>
+<li><img alt="Kailee Mills Foundation" data-tina-field={tf('s6.img_22')} height="112" loading="lazy" src={d.s6.img_22} width="200"/></li>
+<li><img alt="Katy ISD" data-tina-field={tf('s6.img_23')} height="112" loading="lazy" src={d.s6.img_23} width="200"/></li>
+<li><img alt="Kickstart Kids" data-tina-field={tf('s6.img_24')} height="112" loading="lazy" src={d.s6.img_24} width="200"/></li>
+<li><img alt="Kids' Meals" data-tina-field={tf('s6.img_25')} height="112" loading="lazy" src={d.s6.img_25} width="200"/></li>
+<li><img alt="Lance McCullers Foundation" data-tina-field={tf('s6.img_26')} height="112" loading="lazy" src={d.s6.img_26} width="200"/></li>
+<li><img alt="Literacy Now" data-tina-field={tf('s6.img_27')} height="112" loading="lazy" src={d.s6.img_27} width="200"/></li>
+<li><img alt="Living Water International" data-tina-field={tf('s6.img_28')} height="112" loading="lazy" src={d.s6.img_28} width="200"/></li>
+<li><img alt="MLK Grand Parade" data-tina-field={tf('s6.img_29')} height="112" loading="lazy" src={d.s6.img_29} width="200"/></li>
+<li><img alt="PTSD Foundation of America" data-tina-field={tf('s6.img_30')} height="112" loading="lazy" src={d.s6.img_30} width="200"/></li>
+<li><img alt="Paetow High School" data-tina-field={tf('s6.img_31')} height="112" loading="lazy" src={d.s6.img_31} width="200"/></li>
+<li><img alt="Periwinkle Foundation" data-tina-field={tf('s6.img_32')} height="112" loading="lazy" src={d.s6.img_32} width="200"/></li>
+<li><img alt="Post Oak School" data-tina-field={tf('s6.img_33')} height="112" loading="lazy" src={d.s6.img_33} width="200"/></li>
+<li><img alt="Regis School" data-tina-field={tf('s6.img_34')} height="112" loading="lazy" src={d.s6.img_34} width="200"/></li>
+<li><img alt="Rotary Club of The Woodlands" data-tina-field={tf('s6.img_35')} height="112" loading="lazy" src={d.s6.img_35} width="200"/></li>
+<li><img alt="SIRE Therapeutic Horsemanship" data-tina-field={tf('s6.img_36')} height="112" loading="lazy" src={d.s6.img_36} width="200"/></li>
+<li><img alt="Sacred Heart Catholic School" data-tina-field={tf('s6.img_37')} height="112" loading="lazy" src={d.s6.img_37} width="200"/></li>
+<li><img alt="Second Baptist Church" data-tina-field={tf('s6.img_38')} height="112" loading="lazy" src={d.s6.img_38} width="200"/></li>
+<li><img alt="Souper Bowl of Caring" data-tina-field={tf('s6.img_39')} height="112" loading="lazy" src={d.s6.img_39} width="200"/></li>
+<li><img alt="Spring Branch Memorial Sports Association" data-tina-field={tf('s6.img_40')} height="112" loading="lazy" src={d.s6.img_40} width="200"/></li>
+<li><img alt="St. Anne Catholic School" data-tina-field={tf('s6.img_41')} height="112" loading="lazy" src={d.s6.img_41} width="200"/></li>
+<li><img alt="St. Thomas Episcopal" data-tina-field={tf('s6.img_42')} height="112" loading="lazy" src={d.s6.img_42} width="200"/></li>
+<li><img alt="Sugar Land Space Cowboys" data-tina-field={tf('s6.img_43')} height="112" loading="lazy" src={d.s6.img_43} width="200"/></li>
+<li><img alt="Sunshine Kids" data-tina-field={tf('s6.img_44')} height="112" loading="lazy" src={d.s6.img_44} width="200"/></li>
+<li><img alt="Theatre Under The Stars" data-tina-field={tf('s6.img_45')} height="112" loading="lazy" src={d.s6.img_45} width="200"/></li>
+<li><img alt="Texas Exes" data-tina-field={tf('s6.img_46')} height="112" loading="lazy" src={d.s6.img_46} width="200"/></li>
+</ul>
+</div>
+</section>
+<!-- ACT 7 - CLOSE - device family: DRIFT -->
+<section aria-labelledby="close-title" class="section" data-sc-act="flow" data-sc-drift="#eef2fb">
+<div class="wrap">
+<div class="cta-band" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s7.p_1')}>{d.s7.p_1}</p>
+<h2 data-tina-field={tf('s7.h2_2')} id="close-title">{d.s7.h2_2}</h2>
+<p>{d.s7.p_3} <a data-tina-field={tf('s7.a_6')} href="mailto:JohnnyBravoEntertainment@gmail.com">{d.s7.a_6}</a> {d.s7.p_4} <a data-tina-field={tf('s7.a_7')} href="news.html">{d.s7.a_7}</a> {d.s7.p_5}</p>
+<div class="cta-band__actions">
+<a class="btn btn--lg" href="contact.html">{d.s7.a_8} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a>
+<a class="btn btn--ghost-light btn--lg" data-tina-field={tf('s7.a_9')} href="news.html">{d.s7.a_9}</a>
+</div>
+</div>
+</div>
+</section>
+

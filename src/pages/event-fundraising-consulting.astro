@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import EventFundraisingConsultingBody from '../components/pages/EventFundraisingConsultingBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('event-fundraising-consulting');
+const configResult = await getConfig();
+const d = page.data.pageEventFundraisingConsulting as any;
+const config = configResult.data.config as any;
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="event-fundraising-consulting.html" config={config}>
+  <TinaIsland name="page-event-fundraising-consulting" wrapper={{ tag: 'div' }} primary>
+    <EventFundraisingConsultingBody data={d} />
+  </TinaIsland>
+</Base>

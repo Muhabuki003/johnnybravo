@@ -1,0 +1,352 @@
+---
+import { tinaField } from '@tinacms/astro';
+interface Props { data: any }
+const d = Astro.props.data;
+const tf = (p: string) => tinaField(d, p);
+---
+
+<!-- ACT 1 - HERO - device family: REVEAL -->
+<section aria-labelledby="hero-title" class="hero" data-sc-act="flow">
+<div class="hero__inner wrap">
+<div class="hero__copy" data-sc-in="" data-sc-stagger="90">
+<p class="eyebrow" data-tina-field={tf('s1.p_1')}>{d.s1.p_1}</p>
+<h1 class="hero__title" id="hero-title">{d.s1.h1_2} <em data-tina-field={tf('s1.em_3')}>{d.s1.em_3}</em></h1>
+<p class="hero__sub" data-tina-field={tf('s1.p_4')}>{d.s1.p_4}</p>
+<div class="hero__actions">
+<a class="btn btn--primary btn--lg" href="contact.html">{d.s1.a_5} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a>
+<a class="btn btn--ghost-light btn--lg" data-tina-field={tf('s1.a_6')} href="testimonials.html">{d.s1.a_6}</a>
+</div>
+<ul class="hero__facts">
+<li data-tina-field={tf('s1.li_7')}>{d.s1.li_7}</li>
+<li data-tina-field={tf('s1.li_8')}>{d.s1.li_8}</li>
+<li data-tina-field={tf('s1.li_9')}>{d.s1.li_9}</li>
+</ul>
+</div>
+<div class="hero__stage" data-sc-in="">
+<div class="media-frame media-frame--wide">
+<img alt="PaperCity, December 30 2022" data-tina-field={tf('s1.img_1')} height="679" src={d.s1.img_1} width="980"/>
+</div>
+<p class="hero__caption" data-tina-field={tf('s1.p_10')}>{d.s1.p_10}</p>
+</div>
+</div>
+</section>
+<!-- ACT 2 - THE ARCHIVE AT A GLANCE - device family: COUNTER -->
+<section aria-labelledby="archive-title" class="section section--dark" data-sc-act="flow">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s2.p_1')}>{d.s2.p_1}</p>
+<h2 data-tina-field={tf('s2.h2_2')} id="archive-title">{d.s2.h2_2}</h2>
+</div>
+<ul class="stat-row" data-sc-in="">
+<li>
+<span class="stat">
+<span class="stat__num"><span data-sc-count="0 27" data-sc-count-at="0.08 0.5">27</span></span>
+<span class="stat__label">Press clippings collected in this archive</span>
+</span>
+</li>
+<li>
+<span class="stat">
+<span class="stat__num"><span data-sc-count="0 17" data-sc-count-at="0.16 0.58">17</span></span>
+<span class="stat__label">Publications and outlets credited in these clippings</span>
+</span>
+</li>
+<li>
+<span class="stat">
+<span class="stat__num" data-tina-field={tf('s2.span_3')}>{d.s2.span_3}</span>
+<span class="stat__label" data-tina-field={tf('s2.span_4')}>{d.s2.span_4}</span>
+</span>
+</li>
+</ul>
+</div>
+</section>
+<!-- ACT 3 - PRESS WALL - device family: KINETIC TYPE -->
+<section aria-labelledby="press-title" class="section" data-sc-act="flow">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s3.p_1')}>{d.s3.p_1}</p>
+<h2 data-sc-cue="0.02 1 0.12" data-sc-kinetic="words" data-tina-field={tf('s3.h2_2')} id="press-title">{d.s3.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s3.p_3')}>{d.s3.p_3}</p>
+</div>
+<div class="grid grid--3" data-sc-in="">
+<article class="card card--press">
+<div class="card__media">
+<img alt="PaperCity, Dec 30, 2022" data-tina-field={tf('s3.img_1')} height="679" loading="lazy" src={d.s3.img_1} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_4')}>{d.s3.p_4}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_5')}>{d.s3.h3_5}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_6')}>{d.s3.p_6}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_7')}>{d.s3.p_7}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_8')}>{d.s3.h3_8}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_9')}>{d.s3.p_9}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Click2Houston, Aug 28, 2022" data-tina-field={tf('s3.img_2')} height="679" loading="lazy" src={d.s3.img_2} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_10')}>{d.s3.p_10}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_11')}>{d.s3.h3_11}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_12')}>{d.s3.p_12}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Woodlands Online, Aug 24, 2022" data-tina-field={tf('s3.img_3')} height="679" loading="lazy" src={d.s3.img_3} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_13')}>{d.s3.p_13}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_14')}>{d.s3.h3_14}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_15')}>{d.s3.p_15}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="PaperCity, Feb 07, 2022" data-tina-field={tf('s3.img_4')} height="679" loading="lazy" src={d.s3.img_4} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_16')}>{d.s3.p_16}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_17')}>{d.s3.h3_17}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_18')}>{d.s3.p_18}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Houston Chronicle, Jan 31, 2022" data-tina-field={tf('s3.img_5')} height="679" loading="lazy" src={d.s3.img_5} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_19')}>{d.s3.p_19}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_20')}>{d.s3.h3_20}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_21')}>{d.s3.p_21}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Houston Culture Map, Nov 22, 2021" data-tina-field={tf('s3.img_6')} height="679" loading="lazy" src={d.s3.img_6} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_22')}>{d.s3.p_22}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_23')}>{d.s3.h3_23}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_24')}>{d.s3.p_24}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_25')}>{d.s3.p_25}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_26')}>{d.s3.h3_26}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_27')}>{d.s3.p_27}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="The Social Book, Nov 22, 2021" data-tina-field={tf('s3.img_7')} height="679" loading="lazy" src={d.s3.img_7} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_28')}>{d.s3.p_28}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_29')}>{d.s3.h3_29}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_30')}>{d.s3.p_30}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="CKW Luxe, Nov 12, 2021" data-tina-field={tf('s3.img_8')} height="679" loading="lazy" src={d.s3.img_8} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_31')}>{d.s3.p_31}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_32')}>{d.s3.h3_32}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_33')}>{d.s3.p_33}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Broadway World, Oct 28, 2021" data-tina-field={tf('s3.img_9')} height="679" loading="lazy" src={d.s3.img_9} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_34')}>{d.s3.p_34}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_35')}>{d.s3.h3_35}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_36')}>{d.s3.p_36}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Houston CityBook, Oct 13, 2021" data-tina-field={tf('s3.img_10')} height="679" loading="lazy" src={d.s3.img_10} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_37')}>{d.s3.p_37}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_38')}>{d.s3.h3_38}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_39')}>{d.s3.p_39}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="The PaperCity, Aug 27, 2021" data-tina-field={tf('s3.img_11')} height="679" loading="lazy" src={d.s3.img_11} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_40')}>{d.s3.p_40}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_41')}>{d.s3.h3_41}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_42')}>{d.s3.p_42}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Ft Bend Independent, Apr 09, 2021" data-tina-field={tf('s3.img_12')} height="679" loading="lazy" src={d.s3.img_12} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_43')}>{d.s3.p_43}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_44')}>{d.s3.h3_44}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_45')}>{d.s3.p_45}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Culture Map, Jan 26, 2021" data-tina-field={tf('s3.img_13')} height="679" loading="lazy" src={d.s3.img_13} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_46')}>{d.s3.p_46}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_47')}>{d.s3.h3_47}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_48')}>{d.s3.p_48}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Philanthropy Lifestyles, Jan 06, 2021" data-tina-field={tf('s3.img_14')} height="679" loading="lazy" src={d.s3.img_14} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_49')}>{d.s3.p_49}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_50')}>{d.s3.h3_50}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_51')}>{d.s3.p_51}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Society Texas, Nov 09, 2020" data-tina-field={tf('s3.img_15')} height="679" loading="lazy" src={d.s3.img_15} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_52')}>{d.s3.p_52}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_53')}>{d.s3.h3_53}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_54')}>{d.s3.p_54}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Culture Map, Oct 28, 2020" data-tina-field={tf('s3.img_16')} height="679" loading="lazy" src={d.s3.img_16} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_55')}>{d.s3.p_55}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_56')}>{d.s3.h3_56}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_57')}>{d.s3.p_57}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="PaperCity, Oct 26, 2020" data-tina-field={tf('s3.img_17')} height="679" loading="lazy" src={d.s3.img_17} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_58')}>{d.s3.p_58}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_59')}>{d.s3.h3_59}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_60')}>{d.s3.p_60}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="The Katy News, Jul 30, 2020" data-tina-field={tf('s3.img_18')} height="679" loading="lazy" src={d.s3.img_18} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_61')}>{d.s3.p_61}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_62')}>{d.s3.h3_62}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_63')}>{d.s3.p_63}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Houston Chronicle, Jan 28, 2020" data-tina-field={tf('s3.img_19')} height="679" loading="lazy" src={d.s3.img_19} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_64')}>{d.s3.p_64}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_65')}>{d.s3.h3_65}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_66')}>{d.s3.p_66}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="PaperCity, Aug 23, 2019" data-tina-field={tf('s3.img_20')} height="679" loading="lazy" src={d.s3.img_20} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_67')}>{d.s3.p_67}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_68')}>{d.s3.h3_68}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_69')}>{d.s3.p_69}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Houston Chronicle, Aug 22, 2019" data-tina-field={tf('s3.img_21')} height="679" loading="lazy" src={d.s3.img_21} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_70')}>{d.s3.p_70}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_71')}>{d.s3.h3_71}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_72')}>{d.s3.p_72}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Society Texas, Jun 28, 2019" data-tina-field={tf('s3.img_22')} height="679" loading="lazy" src={d.s3.img_22} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_73')}>{d.s3.p_73}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_74')}>{d.s3.h3_74}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_75')}>{d.s3.p_75}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Hello Woodlands, May 03, 2017" data-tina-field={tf('s3.img_23')} height="679" loading="lazy" src={d.s3.img_23} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_76')}>{d.s3.p_76}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_77')}>{d.s3.h3_77}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_78')}>{d.s3.p_78}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="City of Houston, Mar 18, 2012" data-tina-field={tf('s3.img_24')} height="679" loading="lazy" src={d.s3.img_24} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_79')}>{d.s3.p_79}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_80')}>{d.s3.h3_80}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_81')}>{d.s3.p_81}</p>
+</div>
+</article>
+<article class="card card--press">
+<div class="card__media">
+<img alt="Culture Map, Jun 16, 2010" data-tina-field={tf('s3.img_25')} height="679" loading="lazy" src={d.s3.img_25} width="980"/>
+</div>
+<div class="card__inner">
+<p class="card__meta" data-tina-field={tf('s3.p_82')}>{d.s3.p_82}</p>
+<h3 class="card__title" data-tina-field={tf('s3.h3_83')}>{d.s3.h3_83}</h3>
+<p class="card__body" data-tina-field={tf('s3.p_84')}>{d.s3.p_84}</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- ACT 4 - CLOSE - device family: DRIFT -->
+<section aria-labelledby="close-title" class="section section--soft" data-sc-act="flow" data-sc-drift="#eef2fb">
+<div class="wrap">
+<div class="cta-band" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s4.p_1')}>{d.s4.p_1}</p>
+<h2 data-tina-field={tf('s4.h2_2')} id="close-title">{d.s4.h2_2}</h2>
+<p>{d.s4.p_3} <a data-tina-field={tf('s4.a_5')} href="mailto:JohnnyBravoEntertainment@gmail.com">{d.s4.a_5}</a> {d.s4.p_4}</p>
+<div class="cta-band__actions">
+<a class="btn btn--lg" href="contact.html">{d.s4.a_6} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a>
+<a class="btn btn--ghost-light btn--lg" data-tina-field={tf('s4.a_7')} href="about.html">{d.s4.a_7}</a>
+</div>
+</div>
+</div>
+</section>
+

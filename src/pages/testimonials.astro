@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import TestimonialsBody from '../components/pages/TestimonialsBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('testimonials');
+const configResult = await getConfig();
+const d = page.data.pageTestimonials as any;
+const config = configResult.data.config as any;
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="testimonials.html" config={config}>
+  <TinaIsland name="page-testimonials" wrapper={{ tag: 'div' }} primary>
+    <TestimonialsBody data={d} />
+  </TinaIsland>
+</Base>

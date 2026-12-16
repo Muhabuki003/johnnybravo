@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import ServicesBody from '../components/pages/ServicesBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('services');
+const configResult = await getConfig();
+const d = page.data.pageServices as any;
+const config = configResult.data.config as any;
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="services.html" config={config}>
+  <TinaIsland name="page-services" wrapper={{ tag: 'div' }} primary>
+    <ServicesBody data={d} />
+  </TinaIsland>
+</Base>

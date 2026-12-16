@@ -1,0 +1,71 @@
+---
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+	title: string;
+	description: string;
+	pageId: string;
+	config: any;
+	headExtra?: string;
+}
+const { title, description, pageId, config, headExtra = '' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL('/assets/img/2023__07__JBE_Social-image.jpg', Astro.site).href;
+const ogTitle = title;
+const ogDescription = description;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+<meta name="theme-color" content="#00123a">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/2021__02__favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Johnny Bravo Entertainment">
+<meta property="og:title" content={ogTitle}>
+<meta property="og:description" content={ogDescription}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={ogImage}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={ogTitle}>
+<meta name="twitter:description" content={ogDescription}>
+<meta name="twitter:image" content={ogImage}>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="assets/craft/sc-devices.css">
+<link rel="stylesheet" href="assets/craft/fx-beam.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<noscript><style>[data-sc-in],[data-sc-stagger]>*{opacity:1!important;transform:none!important}[data-sc-reveal]{clip-path:none!important}</style></noscript>
+<Fragment set:html={headExtra} />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<TinaIsland name="header" wrapper={{ tag: 'header', className: 'site-header' }} params={{ page: pageId }}>
+	<Header config={config} pageId={pageId} />
+</TinaIsland>
+<main id="main">
+<slot />
+</main>
+<TinaIsland name="footer" wrapper={{ tag: 'footer', className: 'site-footer' }}>
+	<Footer config={config} />
+</TinaIsland>
+<script is:inline src="assets/craft/scrollcraft.js"></script>
+<script is:inline src="assets/craft/fx-reveal.js"></script>
+<script is:inline src="assets/craft/fx-orbs.js"></script>
+<script is:inline src="assets/vendor/border-beam.js"></script>
+<script is:inline src="assets/vendor/metal-fx.js"></script>
+<script is:inline src="assets/js/three.min.js"></script>
+<script is:inline src="assets/js/logo-3d.js"></script>
+<script is:inline src="assets/js/site.js"></script>
+</body>
+</html>

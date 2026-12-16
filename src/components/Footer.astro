@@ -1,0 +1,44 @@
+---
+import { tinaField } from '@tinacms/astro';
+interface Props { config: any }
+const { config } = Astro.props;
+const f = config.footer ?? {};
+const brand = config.brand ?? {};
+---
+<div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img class="footer-brand__mark" src={brand.logoReverse} width="3018" height="1662" alt="Johnny Bravo Entertainment" loading="lazy">
+      <p class="footer-brand__blurb" data-tina-field={tinaField(config, 'footer.blurb')}>{f.blurb}</p>
+      <ul class="footer-social">
+        {(f.social ?? []).map((s: any) => (
+          <li><a href={s.href} data-tina-field={tinaField(config, 'footer.social')}>{s.label}</a></li>
+        ))}
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading" data-tina-field={tinaField(config, 'footer.servicesHeading')}>{f.servicesHeading}</p>
+      <ul class="footer-list">
+        {(f.servicesLinks ?? []).map((l: any) => (
+          <li><a href={l.href} data-tina-field={tinaField(config, 'footer.servicesLinks')}>{l.label}</a></li>
+        ))}
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading" data-tina-field={tinaField(config, 'footer.quickHeading')}>{f.quickHeading}</p>
+      <ul class="footer-list">
+        {(f.quickLinks ?? []).map((l: any) => (
+          <li><a href={l.href} data-tina-field={tinaField(config, 'footer.quickLinks')}>{l.label}</a></li>
+        ))}
+        <li><a href={'mailto:' + f.email} data-tina-field={tinaField(config, 'footer.email')}>{f.email}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <p class="mb-0">© <span data-year>2026</span> {brand.name} | Website by <a href="https://bookistudios.com" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">BookiStudios</a></p>
+    <div class="footer-bar__legal">
+      <span data-tina-field={tinaField(config, 'footer.city')}>{f.city}</span>
+      <span data-tina-field={tinaField(config, 'footer.license')}>{f.license}</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import AuctionsFundraisingBody from '../components/pages/AuctionsFundraisingBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('auctions-fundraising');
+const configResult = await getConfig();
+const d = page.data.pageAuctionsFundraising as any;
+const config = configResult.data.config as any;
+const headExtra = "<style>\n/* Page-local contrast fixes (this page only; site.css untouched).\n   .cta-band a{color:white} in site.css outranks .btn{color:var(--btn-ink)}, so the\n   white cta-band button inherited white ink -> white-on-white. Restore the button ink\n   and keep the ghost button legible on the accent gradient. */\n.cta-band .btn{ color: var(--c-orange-dark); }\n.cta-band a.btn--ghost-light{ color: var(--c-white); --btn-bg: rgba(0,18,58,.34); --btn-line: rgba(255,255,255,.72); }\n</style>";
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="auctions-fundraising.html" config={config}>
+  <TinaIsland name="page-auctions-fundraising" wrapper={{ tag: 'div' }} primary>
+    <AuctionsFundraisingBody data={d} />
+  </TinaIsland>
+</Base>

@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactBody from '../components/pages/ContactBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('contact');
+const configResult = await getConfig();
+const d = page.data.pageContact as any;
+const config = configResult.data.config as any;
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="contact.html" config={config}>
+  <TinaIsland name="page-contact" wrapper={{ tag: 'div' }} primary>
+    <ContactBody data={d} />
+  </TinaIsland>
+</Base>

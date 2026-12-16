@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import McBody from '../components/pages/McBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('mc');
+const configResult = await getConfig();
+const d = page.data.pageMc as any;
+const config = configResult.data.config as any;
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="mc.html" config={config}>
+  <TinaIsland name="page-mc" wrapper={{ tag: 'div' }} primary>
+    <McBody data={d} />
+  </TinaIsland>
+</Base>

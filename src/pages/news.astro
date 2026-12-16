@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsBody from '../components/pages/NewsBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('news');
+const configResult = await getConfig();
+const d = page.data.pageNews as any;
+const config = configResult.data.config as any;
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="news.html" config={config}>
+  <TinaIsland name="page-news" wrapper={{ tag: 'div' }} primary>
+    <NewsBody data={d} />
+  </TinaIsland>
+</Base>

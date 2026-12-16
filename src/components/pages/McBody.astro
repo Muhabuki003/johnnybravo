@@ -1,0 +1,214 @@
+---
+import { tinaField } from '@tinacms/astro';
+interface Props { data: any }
+const d = Astro.props.data;
+const tf = (p: string) => tinaField(d, p);
+---
+
+<!-- ACT 1 · HERO · device family: REVEAL -->
+<section aria-labelledby="hero-title" class="hero" data-sc-act="flow">
+<div class="hero__inner wrap">
+<div class="hero__copy" data-sc-in="" data-sc-stagger="90">
+<p class="eyebrow" data-tina-field={tf('s1.p_1')}>{d.s1.p_1}</p>
+<h1 class="hero__title" id="hero-title">{d.s1.h1_2} <em data-tina-field={tf('s1.em_4')}>{d.s1.em_4}</em> {d.s1.h1_3}</h1>
+<p class="hero__sub" data-tina-field={tf('s1.p_5')}>{d.s1.p_5}</p>
+<div class="hero__actions">
+<a class="btn btn--primary btn--lg" href="contact.html">{d.s1.a_6} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a>
+<a class="btn btn--ghost-light btn--lg" data-tina-field={tf('s1.a_7')} href="#mc-packages">{d.s1.a_7}</a>
+</div>
+<ul class="hero__facts">
+<li data-tina-field={tf('s1.li_8')}>{d.s1.li_8}</li>
+<li data-tina-field={tf('s1.li_9')}>{d.s1.li_9}</li>
+<li data-tina-field={tf('s1.li_10')}>{d.s1.li_10}</li>
+</ul>
+</div>
+<div class="hero__stage" data-sc-in="">
+<div class="hero__stage-inner">
+<canvas aria-label="Johnny Bravo Entertainment" class="hero__canvas" data-logo3d="" role="img"></canvas>
+</div>
+<p class="hero__caption" data-tina-field={tf('s1.p_11')}>{d.s1.p_11}</p>
+</div>
+</div>
+</section>
+<!-- ACT 2 · THE PROFESSIONAL MC · device family: PARALLAX -->
+<section aria-labelledby="mc-intro-title" class="section" data-sc-act="flow">
+<div class="wrap">
+<div class="split split--media-first">
+<div class="split__media">
+<div class="drift-frame">
+<img alt="Johnny Bravo on stage as MC at the GHBA PRISM Awards show" data-sc-parallax="-0.12" data-tina-field={tf('s2.img_1')} height="720" loading="lazy" src={d.s2.img_1} width="1280"/>
+</div>
+</div>
+<div class="split__copy">
+<p class="eyebrow" data-tina-field={tf('s2.p_1')}>{d.s2.p_1}</p>
+<h2 data-tina-field={tf('s2.h2_2')} id="mc-intro-title">{d.s2.h2_2}</h2>
+<p data-tina-field={tf('s2.p_3')}>{d.s2.p_3}</p>
+<p data-tina-field={tf('s2.p_4')}>{d.s2.p_4}</p>
+<p class="note" data-tina-field={tf('s2.p_5')}>{d.s2.p_5}</p>
+<p class="mt-6"><a class="btn btn--ghost" href="contact.html">{d.s2.a_6} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a></p>
+</div>
+</div>
+</div>
+</section>
+<!-- ACT 3 · VIRTUAL MC + ADD-ONS · device family: REVEAL · Libraries.dev effect 2 of 2: BorderBeam -->
+<section aria-labelledby="virtual-mc-title" class="section section--soft" data-sc-act="flow">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s3.p_1')}>{d.s3.p_1}</p>
+<h2 data-tina-field={tf('s3.h2_2')} id="virtual-mc-title">{d.s3.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s3.p_3')}>{d.s3.p_3}</p>
+</div>
+<div class="grid grid--2" data-sc-in="" data-sc-stagger="90">
+<div class="card fx-beam-host" data-beam="">
+<ul>
+<li data-tina-field={tf('s3.li_4')}>{d.s3.li_4}</li>
+<li data-tina-field={tf('s3.li_5')}>{d.s3.li_5}</li>
+<li data-tina-field={tf('s3.li_6')}>{d.s3.li_6}</li>
+<li data-tina-field={tf('s3.li_7')}>{d.s3.li_7}</li>
+<li data-tina-field={tf('s3.li_8')}>{d.s3.li_8}</li>
+<li data-tina-field={tf('s3.li_9')}>{d.s3.li_9}</li>
+<li data-tina-field={tf('s3.li_10')}>{d.s3.li_10}</li>
+</ul>
+</div>
+<div class="card">
+<h3 class="card__title" data-tina-field={tf('s3.h3_11')}>{d.s3.h3_11}</h3>
+<ul>
+<li data-tina-field={tf('s3.li_12')}>{d.s3.li_12}</li>
+<li data-tina-field={tf('s3.li_13')}>{d.s3.li_13}</li>
+<li data-tina-field={tf('s3.li_14')}>{d.s3.li_14}</li>
+</ul>
+<p class="note" data-tina-field={tf('s3.p_15')}>{d.s3.p_15}</p>
+<p class="card__foot"><a class="link-arrow" href="services.html">{d.s3.a_16} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a></p>
+</div>
+</div>
+</div>
+</section>
+<!-- ACT 4 · MC PACKAGES · device family: REVEAL -->
+<section aria-labelledby="mc-packages-title" class="section" data-sc-act="flow" id="mc-packages">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s4.p_1')}>{d.s4.p_1}</p>
+<h2 data-tina-field={tf('s4.h2_2')} id="mc-packages-title">{d.s4.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s4.p_3')}>{d.s4.p_3}</p>
+</div>
+<div class="grid grid--3" data-sc-in="" data-sc-stagger="90">
+<article class="card">
+<p class="card__meta" data-tina-field={tf('s4.p_4')}>{d.s4.p_4}</p>
+<p class="stat"><span class="stat__num" data-tina-field={tf('s4.span_5')}>{d.s4.span_5}</span><span class="stat__label" data-tina-field={tf('s4.span_6')}>{d.s4.span_6}</span></p>
+<ul class="small">
+<li data-tina-field={tf('s4.li_7')}>{d.s4.li_7}</li>
+<li data-tina-field={tf('s4.li_8')}>{d.s4.li_8}</li>
+<li data-tina-field={tf('s4.li_9')}>{d.s4.li_9}</li>
+</ul>
+<p class="note" data-tina-field={tf('s4.p_10')}>{d.s4.p_10}</p>
+<p class="card__foot"><a class="btn btn--primary btn--sm" href="contact.html">{d.s4.a_11} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a></p>
+</article>
+<article class="card">
+<p class="card__meta" data-tina-field={tf('s4.p_12')}>{d.s4.p_12}</p>
+<p class="stat"><span class="stat__num" data-tina-field={tf('s4.span_13')}>{d.s4.span_13}</span><span class="stat__label" data-tina-field={tf('s4.span_14')}>{d.s4.span_14}</span></p>
+<ul class="small">
+<li data-tina-field={tf('s4.li_15')}>{d.s4.li_15}</li>
+<li data-tina-field={tf('s4.li_16')}>{d.s4.li_16}</li>
+<li data-tina-field={tf('s4.li_17')}>{d.s4.li_17}</li>
+<li data-tina-field={tf('s4.li_18')}>{d.s4.li_18}</li>
+</ul>
+<p class="note" data-tina-field={tf('s4.p_19')}>{d.s4.p_19}</p>
+<p class="card__foot"><a class="btn btn--primary btn--sm" href="contact.html">{d.s4.a_20} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a></p>
+</article>
+<article class="card">
+<p class="card__meta" data-tina-field={tf('s4.p_21')}>{d.s4.p_21}</p>
+<p><span class="pill" data-tina-field={tf('s4.span_22')}>{d.s4.span_22}</span></p>
+<p class="stat"><span class="stat__num" data-tina-field={tf('s4.span_23')}>{d.s4.span_23}</span><span class="stat__label" data-tina-field={tf('s4.span_24')}>{d.s4.span_24}</span></p>
+<ul class="small">
+<li data-tina-field={tf('s4.li_25')}>{d.s4.li_25}</li>
+<li data-tina-field={tf('s4.li_26')}>{d.s4.li_26}</li>
+<li data-tina-field={tf('s4.li_27')}>{d.s4.li_27}</li>
+<li data-tina-field={tf('s4.li_28')}>{d.s4.li_28}</li>
+<li data-tina-field={tf('s4.li_29')}>{d.s4.li_29}</li>
+</ul>
+<p class="note" data-tina-field={tf('s4.p_30')}>{d.s4.p_30}</p>
+<p class="card__foot"><a class="btn btn--primary btn--sm" href="contact.html">{d.s4.a_31} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a></p>
+</article>
+</div>
+<div class="media-frame media-frame--wide mt-7" data-sc-in="">
+<img alt="Johnny Bravo hosting an event on stage" data-tina-field={tf('s4.img_1')} height="970" loading="lazy" src={d.s4.img_1} width="1198"/>
+<span class="media-frame__badge" data-tina-field={tf('s4.span_32')}>{d.s4.span_32}</span>
+</div>
+</div>
+</section>
+<!-- ACT 5 · CLIENTS · device family: DRIFT (the ground settles) -->
+<section aria-labelledby="mc-clients-title" class="section section--soft" data-sc-act="flow" data-sc-drift="#eef2fb">
+<div class="wrap">
+<div class="section__head" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s5.p_1')}>{d.s5.p_1}</p>
+<h2 data-tina-field={tf('s5.h2_2')} id="mc-clients-title">{d.s5.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s5.p_3')}>{d.s5.p_3}</p>
+</div>
+<ul class="logo-wall" data-sc-in="" data-sc-stagger="60">
+<li><img alt="City of Houston" data-tina-field={tf('s5.img_1')} loading="lazy" src={d.s5.img_1}/></li>
+<li><img alt="City of Pearland" data-tina-field={tf('s5.img_2')} loading="lazy" src={d.s5.img_2}/></li>
+<li><img alt="Drug Enforcement Administration" data-tina-field={tf('s5.img_3')} loading="lazy" src={d.s5.img_3}/></li>
+<li><img alt="Fellowship of Christian Athletes" data-tina-field={tf('s5.img_4')} loading="lazy" src={d.s5.img_4}/></li>
+<li><img alt="Boots for Troops" data-tina-field={tf('s5.img_5')} loading="lazy" src={d.s5.img_5}/></li>
+<li><img alt="Catholic Charities" data-tina-field={tf('s5.img_6')} loading="lazy" src={d.s5.img_6}/></li>
+<li><img alt="Crohn's &amp; Colitis Foundation" data-tina-field={tf('s5.img_7')} loading="lazy" src={d.s5.img_7}/></li>
+<li><img alt="Duchesne Academy" data-tina-field={tf('s5.img_8')} loading="lazy" src={d.s5.img_8}/></li>
+<li><img alt="Greater Houston Builders Association" data-tina-field={tf('s5.img_9')} loading="lazy" src={d.s5.img_9}/></li>
+<li><img alt="Harris County Sheriff's Office" data-tina-field={tf('s5.img_10')} loading="lazy" src={d.s5.img_10}/></li>
+<li><img alt="Houston Astros" data-tina-field={tf('s5.img_11')} loading="lazy" src={d.s5.img_11}/></li>
+<li><img alt="Houston Fire Department" data-tina-field={tf('s5.img_12')} loading="lazy" src={d.s5.img_12}/></li>
+<li><img alt="Houston Police Department" data-tina-field={tf('s5.img_13')} loading="lazy" src={d.s5.img_13}/></li>
+<li><img alt="Houston Police Foundation" data-tina-field={tf('s5.img_14')} loading="lazy" src={d.s5.img_14}/></li>
+<li><img alt="Hunter's Creek Elementary" data-tina-field={tf('s5.img_15')} loading="lazy" src={d.s5.img_15}/></li>
+<li><img alt="Incarnate Word Academy" data-tina-field={tf('s5.img_16')} loading="lazy" src={d.s5.img_16}/></li>
+<li><img alt="Interfaith of The Woodlands" data-tina-field={tf('s5.img_17')} loading="lazy" src={d.s5.img_17}/></li>
+<li><img alt="Katy ISD" data-tina-field={tf('s5.img_18')} loading="lazy" src={d.s5.img_18}/></li>
+<li><img alt="Leukemia &amp; Lymphoma Society" data-tina-field={tf('s5.img_19')} loading="lazy" src={d.s5.img_19}/></li>
+<li><img alt="MS Society" data-tina-field={tf('s5.img_20')} loading="lazy" src={d.s5.img_20}/></li>
+<li><img alt="Ronald McDonald House Houston" data-tina-field={tf('s5.img_21')} loading="lazy" src={d.s5.img_21}/></li>
+<li><img alt="St Theresa Church School" data-tina-field={tf('s5.img_22')} loading="lazy" src={d.s5.img_22}/></li>
+<li><img alt="Sugar Land Space Cowboys" data-tina-field={tf('s5.img_23')} loading="lazy" src={d.s5.img_23}/></li>
+<li><img alt="Texas Exes" data-tina-field={tf('s5.img_24')} loading="lazy" src={d.s5.img_24}/></li>
+</ul>
+</div>
+</section>
+<!-- ACT 6 · TESTIMONIALS · device family: REVEAL -->
+<section aria-labelledby="mc-quotes-title" class="section" data-sc-act="flow">
+<div class="wrap">
+<div class="section__head section__head--center" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s6.p_1')}>{d.s6.p_1}</p>
+<h2 data-tina-field={tf('s6.h2_2')} id="mc-quotes-title">{d.s6.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s6.p_3')}>{d.s6.p_3}</p>
+</div>
+<div class="grid grid--3" data-sc-in="" data-sc-stagger="90">
+<figure class="card card--quote quote">
+<blockquote class="quote__text" data-tina-field={tf('s6.blockquote_4')}>{d.s6.blockquote_4}</blockquote>
+<figcaption class="quote__who">{d.s6.figcaption_5}<span class="quote__org" data-tina-field={tf('s6.span_6')}>{d.s6.span_6}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<blockquote class="quote__text" data-tina-field={tf('s6.blockquote_7')}>{d.s6.blockquote_7}</blockquote>
+<figcaption class="quote__who">{d.s6.figcaption_8}<span class="quote__org" data-tina-field={tf('s6.span_9')}>{d.s6.span_9}</span></figcaption>
+</figure>
+<figure class="card card--quote quote">
+<blockquote class="quote__text" data-tina-field={tf('s6.blockquote_10')}>{d.s6.blockquote_10}</blockquote>
+<figcaption class="quote__who">{d.s6.figcaption_11}<span class="quote__org" data-tina-field={tf('s6.span_12')}>{d.s6.span_12}</span></figcaption>
+</figure>
+</div>
+<p class="center mt-7" data-sc-in=""><a class="btn btn--dark" href="testimonials.html">{d.s6.a_13} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a></p>
+</div>
+</section>
+<!-- ACT 7 · CLOSE -->
+<section aria-labelledby="close-title" class="section">
+<div class="wrap">
+<div class="cta-band" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s7.p_1')}>{d.s7.p_1}</p>
+<h2 data-tina-field={tf('s7.h2_2')} id="close-title">{d.s7.h2_2}</h2>
+<p>{d.s7.p_3} <a data-tina-field={tf('s7.a_5')} href="mailto:JohnnyBravoEntertainment@gmail.com">{d.s7.a_5}</a> {d.s7.p_4}</p>
+<div class="cta-band__actions">
+<a class="btn btn--lg" href="contact.html">{d.s7.a_6} <span aria-hidden="true" class="btn__arrow">&rarr;</span></a>
+<a class="btn btn--ghost-light btn--lg" data-tina-field={tf('s7.a_7')} href="dj-services.html">{d.s7.a_7}</a>
+</div>
+</div>
+</div>
+</section>
+

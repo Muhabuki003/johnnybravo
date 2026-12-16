@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import VirtualFundraisingBody from '../components/pages/VirtualFundraisingBody.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import { getPage, getConfig } from '../lib/data';
+
+const page = await getPage('virtual-fundraising');
+const configResult = await getConfig();
+const d = page.data.pageVirtualFundraising as any;
+const config = configResult.data.config as any;
+---
+<Base title={d.seo.title} description={d.seo.description} pageId="virtual-fundraising.html" config={config}>
+  <TinaIsland name="page-virtual-fundraising" wrapper={{ tag: 'div' }} primary>
+    <VirtualFundraisingBody data={d} />
+  </TinaIsland>
+</Base>

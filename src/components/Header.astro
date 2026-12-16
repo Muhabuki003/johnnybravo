@@ -1,0 +1,28 @@
+---
+import { tinaField } from '@tinacms/astro';
+interface Props { config: any; pageId?: string }
+const { config, pageId } = Astro.props;
+const nav = config.nav ?? [];
+const brand = config.brand ?? {};
+const cta = config.cta ?? {};
+---
+<div class="site-header__inner wrap">
+  <a class="brand" href="index.html" aria-label="Johnny Bravo Entertainment, home" data-tina-field={tinaField(config, 'brand.name')}>
+    <img class="brand__mark" src={brand.logo} width="3018" height="1662" alt="" data-tina-field={tinaField(config, 'brand.logo')}>
+    <span class="brand__name">{brand.name}<span>{brand.sub}</span></span>
+  </a>
+  <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+    <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+  </button>
+  <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
+    <ul class="site-nav__list">
+      {nav.map((item: any) => (
+        <li class="site-nav__item"><a class="site-nav__link" href={item.href} aria-current={item.href === pageId ? 'page' : undefined} data-tina-field={tinaField(config, 'nav')}>{item.label}</a></li>
+      ))}
+      <li class="site-nav__cta"><a class="btn btn--primary" href={cta.href} data-tina-field={tinaField(config, 'cta.label')}>{cta.label} <span class="btn__arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </nav>
+  <div class="site-header__actions">
+    <a class="btn btn--primary btn--sm site-header__book" href={cta.href} data-metal data-tina-field={tinaField(config, 'cta.label')}>{cta.label}</a>
+  </div>
+</div>

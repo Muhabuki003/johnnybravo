@@ -1,0 +1,180 @@
+---
+import { tinaField } from '@tinacms/astro';
+interface Props { data: any }
+const d = Astro.props.data;
+const tf = (p: string) => tinaField(d, p);
+---
+
+<!-- ACT 1 · HERO · device family: REVEAL -->
+<section aria-labelledby="contact-title" class="hero" data-sc-act="flow">
+<div class="hero__inner wrap">
+<div class="hero__copy" data-sc-in="" data-sc-stagger="90">
+<p class="eyebrow" data-tina-field={tf('s1.p_1')}>{d.s1.p_1}</p>
+<h1 class="hero__title" data-tina-field={tf('s1.h1_2')} id="contact-title">{d.s1.h1_2}</h1>
+<p class="hero__sub">{d.s1.p_3} <a data-tina-field={tf('s1.a_4')} href="mailto:JohnnyBravoEntertainment@gmail.com">{d.s1.a_4}</a>.</p>
+<ul class="hero__facts">
+<li data-tina-field={tf('s1.li_5')}>{d.s1.li_5}</li>
+<li data-tina-field={tf('s1.li_6')}>{d.s1.li_6}</li>
+<li data-tina-field={tf('s1.li_7')}>{d.s1.li_7}</li>
+</ul>
+</div>
+<div class="hero__stage" data-sc-in="">
+<div class="hero__stage-inner">
+<canvas aria-label="Johnny Bravo Entertainment" class="hero__canvas" data-logo3d="" role="img"></canvas>
+</div>
+<p class="hero__caption" data-tina-field={tf('s1.p_8')}>{d.s1.p_8}</p>
+</div>
+</div>
+</section>
+<!-- ACT 2 · FORM · device family: FLOW (craft device: FxOrb busy state) -->
+<section aria-labelledby="form-title" class="section" data-sc-act="flow">
+<div class="wrap">
+<div class="split split--form">
+<div class="split__copy">
+<p class="eyebrow" data-tina-field={tf('s2.p_1')}>{d.s2.p_1}</p>
+<h2 data-tina-field={tf('s2.h2_2')} id="form-title">{d.s2.h2_2}</h2>
+<p class="lead" data-tina-field={tf('s2.p_3')}>{d.s2.p_3}</p>
+<div class="split__media" data-sc-in="">
+<img alt="Johnny &lsquo;Bravo&rsquo; Holloway on the microphone" class="contact-photo" data-tina-field={tf('s2.img_1')} loading="lazy" src={d.s2.img_1}/>
+</div>
+<ul class="contact-facts">
+<li><span class="contact-facts__k" data-tina-field={tf('s2.span_4')}>{d.s2.span_4}</span><a data-tina-field={tf('s2.a_5')} href="mailto:JohnnyBravoEntertainment@gmail.com">{d.s2.a_5}</a></li>
+<li><span class="contact-facts__k" data-tina-field={tf('s2.span_7')}>{d.s2.span_7}</span>{d.s2.li_6}</li>
+<li><span class="contact-facts__k" data-tina-field={tf('s2.span_9')}>{d.s2.span_9}</span>{d.s2.li_8}</li>
+<li><span class="contact-facts__k" data-tina-field={tf('s2.span_10')}>{d.s2.span_10}</span>
+<a data-tina-field={tf('s2.a_11')} href="https://www.facebook.com/JohnnyBravoEntertainment">{d.s2.a_11}</a>,
+              <a data-tina-field={tf('s2.a_12')} href="http://instagram.com/JohnnyBravoHolloway">{d.s2.a_12}</a>,
+              <a data-tina-field={tf('s2.a_13')} href="http://linkedin.com/in/JohnnyHolloway">{d.s2.a_13}</a>
+</li>
+</ul>
+</div>
+<div class="split__form contact-panel" data-sc-in="">
+<form action="mailto:JohnnyBravoEntertainment@gmail.com" class="form" data-contact-form="" enctype="text/plain" method="post" novalidate="">
+<fieldset data-services-group="">
+<legend>I am an <span class="req">*</span></legend>
+<div class="option-grid">
+<label class="option"><input name="contactType" required="" type="radio" value="Individual"/> <span data-tina-field={tf('s2.span_14')}>{d.s2.span_14}</span></label>
+<label class="option"><input name="contactType" required="" type="radio" value="Organization"/> <span data-tina-field={tf('s2.span_15')}>{d.s2.span_15}</span></label>
+</div>
+<p class="field__error" data-error-for="contactType"></p>
+</fieldset>
+<div class="field-row">
+<label class="field">
+<span class="field__label">{d.s2.span_16} <span class="req">*</span></span>
+<input autocomplete="given-name" class="input" name="firstName" required="" type="text"/>
+<span class="field__error"></span>
+</label>
+<label class="field">
+<span class="field__label">{d.s2.span_17} <span class="req">*</span></span>
+<input autocomplete="family-name" class="input" name="lastName" required="" type="text"/>
+<span class="field__error"></span>
+</label>
+</div>
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_18')}>{d.s2.span_18}</span>
+<input autocomplete="organization" class="input" name="organization" type="text"/>
+</label>
+<div class="field-row">
+<label class="field">
+<span class="field__label">{d.s2.span_19} <span class="req">*</span></span>
+<input autocomplete="email" class="input" name="email" required="" type="email"/>
+<span class="field__error"></span>
+</label>
+<label class="field">
+<span class="field__label">{d.s2.span_20} <span class="req">*</span></span>
+<input autocomplete="tel" class="input" name="phone" required="" type="tel"/>
+<span class="field__error"></span>
+</label>
+</div>
+<fieldset>
+<legend>Service(s) Requested <span class="req">*</span></legend>
+<div class="option-grid">
+<label class="option"><input name="services" type="checkbox" value="Auction/Fundraising"/> <span data-tina-field={tf('s2.span_21')}>{d.s2.span_21}</span></label>
+<label class="option"><input name="services" type="checkbox" value="Audio Visual (A/V)"/> <span data-tina-field={tf('s2.span_22')}>{d.s2.span_22}</span></label>
+<label class="option"><input name="services" type="checkbox" value="DJ Services"/> <span data-tina-field={tf('s2.span_23')}>{d.s2.span_23}</span></label>
+<label class="option"><input name="services" type="checkbox" value="Master of Ceremonies (MC)"/> <span data-tina-field={tf('s2.span_24')}>{d.s2.span_24}</span></label>
+<label class="option"><input name="services" type="checkbox" value="Virtual Fundraising"/> <span data-tina-field={tf('s2.span_25')}>{d.s2.span_25}</span></label>
+<label class="option"><input name="services" type="checkbox" value="Event &amp; Fundraising Consultation"/> <span data-tina-field={tf('s2.span_26')}>{d.s2.span_26}</span></label>
+</div>
+<p class="field__error" data-services-error=""></p>
+</fieldset>
+<div class="field-row">
+<label class="field">
+<span class="field__label">{d.s2.span_27} <span class="req">*</span></span>
+<input class="input" inputmode="numeric" name="eventDate" placeholder="MM/DD/YYYY" required="" type="text"/>
+<span class="field__error"></span>
+</label>
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_28')}>{d.s2.span_28}</span>
+<input class="input" name="eventTime" placeholder="6:00 PM &ndash; 10:00 PM" type="text"/>
+</label>
+</div>
+<div class="field-row">
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_29')}>{d.s2.span_29}</span>
+<input class="input" name="venue" type="text"/>
+</label>
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_30')}>{d.s2.span_30}</span>
+<input class="input" name="room" type="text"/>
+</label>
+</div>
+<fieldset>
+<legend>Venue Address</legend>
+<div class="field-row">
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_31')}>{d.s2.span_31}</span>
+<input autocomplete="street-address" class="input" name="street" type="text"/>
+</label>
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_32')}>{d.s2.span_32}</span>
+<input class="input" name="street2" type="text"/>
+</label>
+</div>
+<div class="field-row field-row--3 mt-6">
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_33')}>{d.s2.span_33}</span>
+<input autocomplete="address-level2" class="input" name="city" type="text"/>
+</label>
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_34')}>{d.s2.span_34}</span>
+<input autocomplete="address-level1" class="input" name="state" type="text"/>
+</label>
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_35')}>{d.s2.span_35}</span>
+<input autocomplete="postal-code" class="input" name="zip" type="text"/>
+</label>
+</div>
+<div class="field-row mt-6">
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_36')}>{d.s2.span_36}</span>
+<input autocomplete="country-name" class="input" name="country" type="text" value="United States"/>
+</label>
+</div>
+</fieldset>
+<label class="field">
+<span class="field__label" data-tina-field={tf('s2.span_37')}>{d.s2.span_37}</span>
+<textarea class="textarea" name="message" rows="5"></textarea>
+</label>
+<div class="form-actions">
+<button class="btn btn--primary btn--lg" type="submit">Send booking request <span aria-hidden="true" class="btn__arrow">&rarr;</span></button>
+<span class="form-orb" data-form-orb=""><canvas aria-hidden="true" data-orb="" height="44" width="44"></canvas></span>
+</div>
+<p class="note" data-tina-field={tf('s2.p_38')}>{d.s2.p_38}</p>
+</form>
+<div aria-live="polite" class="form-status" data-form-status="" role="status"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ACT 3 · CLOSE -->
+<section aria-labelledby="close-title" class="section section--tight">
+<div class="wrap">
+<div class="cta-band" data-sc-in="">
+<p class="eyebrow" data-tina-field={tf('s3.p_1')}>{d.s3.p_1}</p>
+<h2 data-tina-field={tf('s3.h2_2')} id="close-title">{d.s3.h2_2}</h2>
+<p>{d.s3.p_3} <a data-tina-field={tf('s3.a_5')} href="mailto:JohnnyBravoEntertainment@gmail.com">{d.s3.a_5}</a> {d.s3.p_4}</p>
+</div>
+</div>
+</section>
+
