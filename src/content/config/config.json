@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Johnny Bravo Entertainment",
+    "description": "MC, auctioneer, DJ, audio-visual and fundraising consulting for Houston galas, events and fundraisers."
+  },
+  "brand": {
+    "name": "Johnny Bravo Entertainment",
+    "sub": "Houston, Texas",
+    "logo": "assets/img/jbe-logo.png",
+    "logoReverse": "assets/img/jbe-logo-rev.png"
+  },
+  "nav": [
+    { "label": "About", "href": "about.html" },
+    { "label": "Services", "href": "services.html" },
+    { "label": "Auctions & Fundraising", "href": "auctions-fundraising.html" },
+    { "label": "Testimonials", "href": "testimonials.html" },
+    { "label": "In The News", "href": "news.html" },
+    { "label": "Contact", "href": "contact.html" }
+  ],
+  "cta": { "label": "Book Now", "href": "contact.html" },
+  "footer": {
+    "blurb": "MC, auctioneer, DJ, audio-visual and fundraising consulting for Houston galas, events and fundraisers. Auctioneer License # 17868.",
+    "email": "JohnnyBravoEntertainment@gmail.com",
+    "city": "Houston, Texas",
+    "license": "Licensed Auctioneer # 17868",
+    "social": [
+      { "label": "Facebook", "href": "https://www.facebook.com/JohnnyBravoEntertainment" },
+      { "label": "Instagram", "href": "http://instagram.com/JohnnyBravoHolloway" },
+      { "label": "LinkedIn", "href": "http://linkedin.com/in/JohnnyHolloway" },
+      { "label": "X", "href": "http://twitter.com/JohnnyBHolloway" },
+      { "label": "YouTube", "href": "https://www.youtube.com/channel/UCBJBKmjn17YCEN6uAzAWsFw?view_as=subscriber" }
+    ],
+    "servicesHeading": "Services",
+    "servicesLinks": [
+      { "label": "Auctions & Fundraising", "href": "auctions-fundraising.html" },
+      { "label": "Audio Visual (A/V)", "href": "audio-visual.html" },
+      { "label": "DJ Services", "href": "dj-services.html" },
+      { "label": "Master of Ceremonies (MC)", "href": "mc.html" },
+      { "label": "Virtual Fundraising", "href": "virtual-fundraising.html" },
+      { "label": "Event & Fundraising Consulting", "href": "event-fundraising-consulting.html" },
+      { "label": "Real Estate", "href": "contact.html" }
+    ],
+    "quickHeading": "Quick Links",
+    "quickLinks": [
+      { "label": "About", "href": "about.html" },
+      { "label": "Services", "href": "services.html" },
+      { "label": "Testimonials", "href": "testimonials.html" },
+      { "label": "In The News", "href": "news.html" },
+      { "label": "Contact", "href": "contact.html" },
+      { "label": "BravoStories Videos", "href": "https://bravostories.com/" }
+    ]
+  }
+}
