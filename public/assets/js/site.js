@@ -350,12 +350,41 @@
           status.scrollIntoView({ block: 'nearest' });
         }
 
-        fetch('https://www.bsaiagents.com/jbe-admin/api/inquiries', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        }).then(function (r) { return r.ok; })
-          .catch(function () { return false; })
+        /* Lead goes straight into the BookiStudios portal dashboard (Inbox →
+           contact → conversation) and the event request is filed as a pending
+           booking on the same record. See portal /api/inquiry + /api/booking. */
+        var leadPage = location.hostname + (location.pathname && location.pathname !== '/'
+          ? location.pathname.replace(/\.html$/, '').replace(/\/$/, '') : '/');
+        var lead = {
+          tenant: 'johnnybravo',
+          name: ((payload.firstName || '') + ' ' + (payload.lastName || '')).trim(),
+          phone: payload.phone || '',
+          email: payload.email || '',
+          message: data.body,
+          page: leadPage
+        };
+        var postJson = function (url, body) {
+          return fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body)
+          }).then(function (r) { return r.ok; }).catch(function () { return false; });
+        };
+        postJson('https://portal.bookistudios.com/api/inquiry', lead)
+          .then(function (ok) {
+            if (!ok) return false;
+            var venueBits = [payload.venue, payload.room, payload.city, payload.state].filter(Boolean);
+            return postJson('https://portal.bookistudios.com/api/booking', {
+              tenant: 'johnnybravo',
+              name: lead.name,
+              phone: lead.phone,
+              email: lead.email,
+              event_type: (payload.services || []).join(', ') || 'Event',
+              event_date: payload.eventDate || '',
+              venue: venueBits.join(', '),
+              notes: data.body
+            }).then(function () { return true; }, function () { return true; });
+          })
           .then(finish);
       }, reduced() ? 0 : 620);
     });
