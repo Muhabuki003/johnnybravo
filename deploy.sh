@@ -14,5 +14,7 @@ export CLOUDFLARE_API_KEY="$(tr -d '\n' < /root/.cf_global_key)"
 # --local reads src/content/** directly (SSG content is baked at build time);
 # --content=local still queried Tina Cloud and ignored edits on disk.
 pnpm exec tinacms build --local --skip-cloud-checks -c "astro build" > /tmp/jb-build.log 2>&1
-./node_modules/.bin/wrangler deploy > /tmp/jb-deploy.log 2>&1
+WR=./node_modules/.bin/wrangler
+[ -x "$WR" ] || WR=/root/.hermes/node/bin/wrangler
+"$WR" deploy > /tmp/jb-deploy.log 2>&1
 echo "deployed $(date -u +%FT%TZ)"
