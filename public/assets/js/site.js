@@ -175,28 +175,18 @@
     }
   }
 
-  /* ----------------------------------------------------------- 08. LOGO 3D
-     Hero mark: assets/js/logo-3d.js (window.JBELogo3D). The component owns its
-     own reduced-motion and no-WebGL fallbacks, so this is just a guarded mount.
-     The canvas MUST be sized by CSS — .hero__stage-inner does that. */
-  function initLogo3D() {
-    var canvas = $('[data-logo3d]');
-    if (!canvas || !window.JBELogo3D) return;
+  /* ----------------------------------------------------------- 08. LOGO DOTS
+     Hero mark: assets/js/logo-dots.js (window.JBELogoDots) — a dot-matrix logo
+     built from the brand PNG, assembled from thousands of particles with
+     pointer scatter + spring return. The canvas is sized by CSS. */
+  function initLogoDots() {
+    var canvas = $('[data-logo-dots]');
+    if (!canvas || !window.JBELogoDots) return;
     try {
-      var handle = window.JBELogo3D.mount(canvas, {
+      window.JBELogoDots.mount(canvas, {
         src: 'assets/img/bravo-entertainment-group-rev.png',
-        alt: 'BravoEntertainmentGroup',
-        sample: 220,
-        depth: 0.17,
-        introDuration: 2200,
-        spin: 0.055,
-        tint: '#f44a25'
+        alt: 'BravoEntertainmentGroup'
       });
-      canvas.addEventListener('jbe3d:ready', function () {
-        var stage = canvas.closest('.hero__stage');
-        if (stage) stage.setAttribute('data-3d-ready', 'true');
-      });
-      window.__jbeDiag3d = function () { return handle && handle.diagnostics && handle.diagnostics(); };
     } catch (e) {}
   }
 
@@ -406,7 +396,7 @@
     initBeam();
     initMetal();
     initOrbs();
-    initLogo3D();
+    initLogoDots();
     initForm();
     docEl.classList.add('js-ready');
   }
