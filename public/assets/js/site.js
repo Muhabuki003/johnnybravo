@@ -184,7 +184,7 @@
     if (!canvas || !window.JBELogo3D) return;
     try {
       var handle = window.JBELogo3D.mount(canvas, {
-        src: 'assets/img/jbe-logo-rev.png',
+        src: 'assets/img/bravo-entertainment-group-rev.png',
         alt: 'BravoEntertainmentGroup',
         sample: 220,
         depth: 0.17,
