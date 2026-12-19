@@ -57,8 +57,8 @@
           var i = ((y | 0) * SAMPLE_W + (x | 0)) * 4;
           var a = data[i + 3];
           if (a > 72) {
-            hx.push((x - SAMPLE_W / 2) + (Math.random() - 0.5) * step);
-            hy.push((sh / 2 - y) + (Math.random() - 0.5) * step);
+            hx.push((x - SAMPLE_W / 2) + (Math.random() - 0.5) * step * 0.25);
+            hy.push((sh / 2 - y) + (Math.random() - 0.5) * step * 0.25);
             cr.push(data[i] / 255, data[i + 1] / 255, data[i + 2] / 255);
           }
         }
@@ -95,7 +95,7 @@
           H[i * 2] = hx[i] * sc;
           H[i * 2 + 1] = cy + hy[i] * sc;
         }
-        mat.size = Math.max(0.95, step * sc * 1.5) * dpr;
+        mat.size = Math.max(0.8, step * sc * 1.25) * dpr;
         Rr = R * Math.min(1.25, Math.max(0.7, W / 520));
       }
       window.addEventListener('resize', size);
@@ -158,8 +158,8 @@
             }
           }
           if (reduce || t * 0.001 >= delay[i]) {
-            var tx = H[h] + Math.sin(tm + phase[i]) * 0.8;
-            var ty = H[h + 1] + Math.cos(tm * 0.9 + phase[i]) * 0.8;
+            var tx = H[h] + Math.sin(tm + phase[i]) * 0.45;
+            var ty = H[h + 1] + Math.cos(tm * 0.9 + phase[i]) * 0.45;
             vx += (tx - px) * sp; vy += (ty - py) * sp;
           }
           vx *= DAMP; vy *= DAMP;
