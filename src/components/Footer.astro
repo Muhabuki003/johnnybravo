@@ -8,7 +8,7 @@ const brand = config.brand ?? {};
 <div class="wrap">
   <div class="footer-grid">
     <div class="footer-brand">
-      <img class="footer-brand__mark" src={brand.logoReverse} width="3018" height="1662" alt="Johnny Bravo Entertainment" loading="lazy">
+      <img class="footer-brand__mark" src={brand.logoReverse} width="1026" height="660" alt="BravoEntertainmentGroup" loading="lazy">
       <p class="footer-brand__blurb" data-tina-field={tinaField(config, 'footer.blurb')}>{f.blurb}</p>
       <ul class="footer-social">
         {(f.social ?? []).map((s: any) => (
@@ -39,6 +39,7 @@ const brand = config.brand ?? {};
     <div class="footer-bar__legal">
       <span data-tina-field={tinaField(config, 'footer.city')}>{f.city}</span>
       <span data-tina-field={tinaField(config, 'footer.license')}>{f.license}</span>
+      <a href="privacy.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Privacy Policy</a>
     </div>
   </div>
 </div>

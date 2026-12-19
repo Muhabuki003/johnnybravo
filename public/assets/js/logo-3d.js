@@ -1,6 +1,6 @@
 /*!
  * logo-3d.js — JBELogo3D v1.0.0
- * Johnny Bravo Entertainment — premium 3D logo hero (hero component only).
+ * BravoEntertainmentGroup — premium 3D logo hero (hero component only).
  *
  * Self-contained. No build step, no npm, no CDN. Requires a locally vendored
  * three.js (r149 non-module build, exposing window.THREE) loaded BEFORE this
@@ -26,7 +26,7 @@
  * handle = { mode, replay(), setReducedMotion(bool), render(), diagnostics(), destroy() }
  *
  * opts (all optional)
- *   src            string   logo image (default '../assets/img/jbe-logo-rev.png')
+ *   src            string   logo image (default '../assets/img/bravo-entertainment-group-rev.png')
  *   alt            string   alt text for the no-WebGL fallback image
  *   sample         number   vertex grid width in cells (default 190; <=150 on small canvases)
  *   depth          number   relief depth as a fraction of mark height (default 0.17)
@@ -76,8 +76,8 @@
   };
 
   var DEFAULTS = {
-    src: '../assets/img/jbe-logo-rev.png',
-    alt: 'Johnny Bravo Entertainment',
+    src: '../assets/img/bravo-entertainment-group-rev.png',
+    alt: 'BravoEntertainmentGroup',
     sample: 260,
     depth: 0.17,
     metalness: 0.62,
