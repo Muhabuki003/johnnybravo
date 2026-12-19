@@ -174,7 +174,7 @@
       window.__dotsDiag = function () {
         var s = 0;
         for (var i = 0; i < n; i++) {
-          var ax = P[i * 2] - H[i * 2], ay = P[i * 2 + 1] - H[i * 2 + 1];
+          var ax = P[i * 3] - H[i * 2], ay = P[i * 3 + 1] - H[i * 2 + 1];
           s += Math.sqrt(ax * ax + ay * ay);
         }
         return { n: n, meanDisp: +(s / n).toFixed(3), w: W, h: Hh, dpr: dpr, step: step };
