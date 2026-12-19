@@ -38,8 +38,10 @@
     function init() {
       var isPhone = Math.min(window.innerWidth, window.innerHeight) < 600;
 
-      /* ---- sample the logo into particles (transparent PNG -> alpha mask) ---- */
-      var SAMPLE_W = 760;
+      /* ---- sample the logo into particles (transparent PNG -> alpha mask) ----
+         Sample at the PNG's native resolution so the small "ENTERTAINMENT" and
+         "GROUP" lines keep every stroke; a 760px downscale dropped letters. */
+      var SAMPLE_W = Math.min(1200, img.naturalWidth || img.width || 1026);
       var aspect = img.height / img.width;
       var sh = Math.max(1, Math.round(SAMPLE_W * aspect));
       var off = document.createElement('canvas');
@@ -48,7 +50,7 @@
       och.drawImage(img, 0, 0, SAMPLE_W, sh);
       var data = och.getImageData(0, 0, SAMPLE_W, sh).data;
 
-      var step = isPhone ? 2.6 : 2.0;
+      var step = isPhone ? 2.6 : 1.35;
       var hx = [], hy = [], cr = [];
       for (var y = 0; y < sh; y += step) {
         for (var x = 0; x < SAMPLE_W; x += step) {
@@ -87,13 +89,13 @@
         ren.setSize(W, Hh, false);
         cam.left = -W / 2; cam.right = W / 2; cam.top = Hh / 2; cam.bottom = -Hh / 2;
         cam.updateProjectionMatrix();
-        var sc = Math.min((W * 0.88) / SAMPLE_W, (Hh * 0.78) / sh);
-        var cy = Hh * 0.035;
+        var sc = Math.min((W * 0.93) / SAMPLE_W, (Hh * 0.86) / sh);
+        var cy = Hh * 0.03;
         for (var i = 0; i < n; i++) {
           H[i * 2] = hx[i] * sc;
           H[i * 2 + 1] = cy + hy[i] * sc;
         }
-        mat.size = Math.max(1.4, step * sc * 1.7) * dpr;
+        mat.size = Math.max(0.95, step * sc * 1.5) * dpr;
         Rr = R * Math.min(1.25, Math.max(0.7, W / 520));
       }
       window.addEventListener('resize', size);
@@ -169,6 +171,14 @@
         if (!reduce) requestAnimationFrame(loop);
       }
       requestAnimationFrame(loop);
+      window.__dotsDiag = function () {
+        var s = 0;
+        for (var i = 0; i < n; i++) {
+          var ax = P[i * 2] - H[i * 2], ay = P[i * 2 + 1] - H[i * 2 + 1];
+          s += Math.sqrt(ax * ax + ay * ay);
+        }
+        return { n: n, meanDisp: +(s / n).toFixed(3), w: W, h: Hh, dpr: dpr, step: step };
+      };
     }
   }
 
