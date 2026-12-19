@@ -1,4 +1,4 @@
-/* Johnny Bravo Entertainment — live content + news feed.
+/* BravoEntertainmentGroup — live content + news feed.
    Reads the pieces the client edits in the site admin and applies them here.
    Static-safe: if the API is unreachable the page is left exactly as authored. */
 (function () {

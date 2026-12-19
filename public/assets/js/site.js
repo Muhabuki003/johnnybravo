@@ -1,5 +1,5 @@
 /* ============================================================================
-   Johnny Bravo Entertainment — site.js
+   BravoEntertainmentGroup — site.js
    Shared behaviour for every page. Plain ES5-safe vanilla JS, no build step,
    no framework, no network. Load order is fixed by BUILD-CONTRACT.md:
 
@@ -185,7 +185,7 @@
     try {
       var handle = window.JBELogo3D.mount(canvas, {
         src: 'assets/img/jbe-logo-rev.png',
-        alt: 'Johnny Bravo Entertainment',
+        alt: 'BravoEntertainmentGroup',
         sample: 220,
         depth: 0.17,
         introDuration: 2200,
