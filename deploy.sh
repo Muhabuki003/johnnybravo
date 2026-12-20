@@ -16,6 +16,13 @@ export CLOUDFLARE_EMAIL=adrienmuhabukibusiness@gmail.com
 export CLOUDFLARE_API_KEY="$(tr -d '\n' < /root/.cf_global_key)"
 export CLOUDFLARE_ACCOUNT_ID="a9c77b1cff6d48f28930ed068bbba95e"
 
+# Build needs deps in node_modules; reinstall quietly if a disk sweep removed them.
+if [ ! -x ./node_modules/.bin/tinacms ] || [ ! -x ./node_modules/.bin/astro ]; then
+  echo "node_modules missing - reinstalling" >> /tmp/jb-build.log
+  pnpm install --frozen-lockfile --prefer-offline >> /tmp/jb-build.log 2>&1 || {
+    echo "ERROR: node_modules missing and pnpm install failed"; exit 1; }
+fi
+
 # --local reads src/content/** directly (SSG content is baked at build time);
 # --content=local still queried Tina Cloud and ignored edits on disk.
 pnpm exec tinacms build --local --skip-cloud-checks -c "astro build" > /tmp/jb-build.log 2>&1
