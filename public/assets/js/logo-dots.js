@@ -78,7 +78,10 @@
         crisp.style.width = w + 'px';
         crisp.style.height = h + 'px';
         crisp.style.left = ((W - w) / 2) + 'px';
-        crisp.style.top = ((Hh - h) / 2 + Hh * 0.03) + 'px';
+        /* Scene y is +up: the particle home centre sits at +Hh*0.03, i.e. Hh*0.03
+           ABOVE the canvas middle. Screen top therefore subtracts it so the crisp
+           layer lands on the exact same pixels as the dot logo (no jump on wake). */
+        crisp.style.top = ((Hh - h) / 2 - Hh * 0.03) + 'px';
       }
 
       if (reduce) {
